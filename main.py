@@ -24,7 +24,7 @@ from PyQt5 import QtGui
 
 
 APP_NAME = "ATD"
-APP_VERSION = "1.12.0"
+APP_VERSION = "1.13.0"
 
 
 class GUI(QDialog):
@@ -477,7 +477,7 @@ class PlayerSection(QWidget):
         combobox_team.setToolTip("Wybór do której drużyny muszą należeć gracze")
 
         combobox_number_of_block = QComboBox()
-        combobox_number_of_block.addItems([str(i) for i in range(1, 17)])
+        combobox_number_of_block.addItems([str(i) for i in range(1, 31)])
 
         input_name_team = QLineEdit()
 
